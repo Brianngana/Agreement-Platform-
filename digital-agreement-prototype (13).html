@@ -469,7 +469,7 @@ function legalScreen(key) {
   const [title, sections] = LEGAL[key];
   return `<div class="panel legal"><h2>${title}</h2><p class="hint" style="margin:-6px 0 4px;">Last updated: 28 September 2026</p>` +
     sections.map(([hd, t]) => `<h3>${hd}</h3><p>${t}</p>`).join('') +
-    `<p class="hint">This is a working draft for the prototype and should be reviewed by a qualified Kenyan lawyer before launch.</p></div>`;
+    `<p class="hint">The best platform to make your agreements.</p></div>`;
 }
 
 const state = { typeId: null, answers: {}, stepPos: 0, status: 'none', code: null, events: [], view: 'home',
@@ -484,7 +484,7 @@ function money(n) { return 'KSh ' + Number(n || 0).toLocaleString(); }
 const agreementTypes = {
   loan: { name: 'Loan agreement',
     steps: [
-      { id: 'lender', label: 'Who is lending the money?', type: 'text', ph: 'e.g. Alex Kinyua' },
+      { id: 'lender', label: 'Who is lending the money?', type: 'text', ph: 'e.g. Brian Ngana' },
       { id: 'borrower', label: 'Who is borrowing?', type: 'text', ph: 'e.g. John Mwangi' },
       { id: 'principal_amount', label: 'How much is being lent? (KSh)', type: 'number', ph: '100000' },
       { id: 'has_interest', label: 'Will there be interest?', type: 'choice', options: [['no','No'],['yes','Yes']] },
@@ -529,7 +529,7 @@ const agreementTypes = {
   },
   partnership: { name: 'Business partnership',
     steps: [
-      { id: 'partner_a', label: 'Who is the first partner?', type: 'text', ph: 'e.g. Alex Kinyua' },
+      { id: 'partner_a', label: 'Who is the first partner?', type: 'text', ph: 'e.g. Brian Ngana' },
       { id: 'partner_b', label: 'Who is the second partner?', type: 'text', ph: 'e.g. Grace Wanjiru' },
       { id: 'contribution_a', label: 'How much is the first partner contributing? (KSh)', type: 'number', ph: '200000' },
       { id: 'contribution_b', label: 'How much is the second partner contributing? (KSh)', type: 'number', ph: '200000' },
